@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro-Tech Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Pro-Tech Software Hub</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="checkout.html">Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="catalog-container">
+        <aside class="sidebar-filter">
+            <h2>Filter by Industry</h2>
+            <form>
+                <label><input type="checkbox" name="industry" value="medical"> Medical</label>
+                <label><input type="checkbox" name="industry" value="automotive"> Automotive</label>
+                <label><input type="checkbox" name="industry" value="construction"> Construction</label>
+            </form>
+        </aside>
+
+        <section class="product-grid">
+            <article class="product-card">
+                <h3>ChartPro Medics 3.0</h3>
+                <p>Medical</p>
+                <p class="price">$1299.99</p>
+                <a href="product.html" class="btn-primary">View Details</a>
+            </article>
+            <article class="product-card">
+                <h3>AutoDiag MasterSuite</h3>
+                <p>Automotive</p>
+                <p class="price">$549.50</p>
+                <a href="product.html" class="btn-primary">View Details</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pro-Tech Software Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,137 @@
+/* Author: Raymond Cantey | Date: August 20, 2026 | Purpose: Core B2B Theme Stylesheet */
+
+/* Global Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF; /* Primary Background */
+    color: #011F5B; /* Primary Text */
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #F0F4F8; /* Secondary Background */
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #011F5B;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #011F5B;
+    font-weight: bold;
+}
+
+/* Buttons & Interactions */
+.btn-primary {
+    display: inline-block;
+    background-color: #4062BB; /* Accent Button */
+    color: #FFFFFF;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.success-msg {
+    color: #2E8B57; /* Success Highlight */
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Layout Blocks */
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.catalog-container {
+    display: flex;
+    padding: 2rem 5%;
+    gap: 2rem;
+}
+
+.sidebar-filter {
+    background-color: #F0F4F8;
+    padding: 1.5rem;
+    width: 250px;
+    border-radius: 8px;
+}
+
+.sidebar-filter label {
+    display: block;
+    margin-top: 10px;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    flex: 1;
+}
+
+.product-card {
+    background-color: #F0F4F8;
+    padding: 1.5rem;
+    border-radius: 8px;
+    width: calc(50% - 1rem);
+    border: 1px solid #ccc;
+}
+
+.checkout-container {
+    padding: 2rem 5%;
+    max-width: 800px;
+    margin: auto;
+}
+
+.billing-form input {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #011F5B;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #011F5B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+    .catalog-container {
+        flex-direction: column;
+    }
+    .sidebar-filter {
+        width: 100%;
+    }
+    .product-card {
+        width: 100%;
+    }
+}
